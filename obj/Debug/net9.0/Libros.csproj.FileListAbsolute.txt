@@ -1,0 +1,14 @@
+C:\Users\luipa\Desktop\POOX\Libros\bin\Debug\net9.0\Libros.exe
+C:\Users\luipa\Desktop\POOX\Libros\bin\Debug\net9.0\Libros.deps.json
+C:\Users\luipa\Desktop\POOX\Libros\bin\Debug\net9.0\Libros.runtimeconfig.json
+C:\Users\luipa\Desktop\POOX\Libros\bin\Debug\net9.0\Libros.dll
+C:\Users\luipa\Desktop\POOX\Libros\bin\Debug\net9.0\Libros.pdb
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.AssemblyInfoInputs.cache
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.AssemblyInfo.cs
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.csproj.CoreCompileInputs.cache
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.dll
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\refint\Libros.dll
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.pdb
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\Libros.genruntimeconfig.cache
+C:\Users\luipa\Desktop\POOX\Libros\obj\Debug\net9.0\ref\Libros.dll
